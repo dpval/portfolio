@@ -1,4 +1,4 @@
-# Donna Valonda — Portfolio
+# Donna — Portfolio
 
 Personal portfolio of Donna Princess R. Valonda, web developer and Zoho automation specialist.
 
